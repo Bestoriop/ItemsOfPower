@@ -16,9 +16,9 @@ local ItemBonusLibStats = {
   { "ATTACKPOWER", "ATTACKPOWERFERAL", "CRIT", "HASTE", "TOHIT", "RANGEDCRIT", "RANGEDATTACKPOWER" },
   { "DMG", "ARCANEDMG", "FIREDMG", "FROSTDMG", "HOLYDMG", "NATUREDMG", "SHADOWDMG", "SPELLCRIT", "SPELLHASTE", "SPELLTOHIT", "SPELLPEN" },
   { "HEAL", "MANAREG", "CASTINGREG" },
-  { "ARMOR", "DEFENSE", "RESILIENCE", "BLOCK", "BLOCKVALUE", "DODGE", "PARRY" },
+  { "ARMOR", "DEFENSE", "BLOCK", "BLOCKVALUE", "DODGE", "PARRY" },
   { "ARCANERES", "FIRERES", "NATURERES", "FROSTRES", "SHADOWRES" },
-  { "MANA", "HEALTH", "HEALTHREG", "VAMPIR", "FISHING", "MINING", "HERBALISM", "SKINNING" },
+  { "MANA", "HEALTH", "HEALTHREG", "FISHING", "MINING", "HERBALISM", "SKINNING" },
 }
 
 local ItemBonusLibHeaders = {
@@ -54,8 +54,6 @@ local StatNames = {
   CASTINGREG = L["Regen while casting"],
   MANA = L["Mana"],
   HEALTHREG = L["Health/5sec"],
-  VAMPIR = L["Vampirism Rating"],
-  RESILIENCE = L["Resilience Rating"],
   ARMOR = L["Base Armor"],
 }
 
